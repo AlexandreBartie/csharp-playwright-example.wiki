@@ -2,7 +2,7 @@ Welcome to the csharp-playwright-example wiki!
 
 This template supports the little steps to create c# console project with playwright automation test library.
 
-## Create C# console project
+## Create console project in C#
 
 Inside the visual code, open your terminal and write the commands below.
 
