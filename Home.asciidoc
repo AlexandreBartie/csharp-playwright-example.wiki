@@ -12,14 +12,14 @@ Inside the visual code, open your terminal and write the commands below.
 
 `cd <name-project>`
 
-## Add Playwright Library in the project
+## Add Playwright Library
 
 This command will install Playwright and allow the creation of automation scripts.
 
 `dotnet add package Microsoft.Playwright`
 
 
-## Write a simple automation script
+## Write a code automation
 
 Overwrite a Program.cs file with this code lines.
 
